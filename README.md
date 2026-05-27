@@ -88,10 +88,6 @@ Run the dashboard:
 streamlit run app.py
 ```
 
-## Example Resume Bullet
-
-Built an IT help desk analytics dashboard using Python, Pandas, SQLite, Streamlit, and Plotly to analyze support ticket volume, SLA compliance, resolution time, department trends, and technician workload.
-
 ## What I Learned
 
 - How to clean and prepare operational data
